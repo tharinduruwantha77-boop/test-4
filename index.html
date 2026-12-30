@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Future Foundation — Surakshitha Hetak | SL Waldren Prosthetic &amp; Orthotic</title>
+    <meta name="description" content="Surakshitha Hetak — Safe Future Foundation provides artificial limbs, mobility aids, rehabilitation support, and social empowerment programs for persons with disabilities in Sri Lanka.">
+    <link rel="icon" type="image/png" href="assets/logonew.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Header -->
+    <header class="site-header" id="siteHeader">
+        <div class="nav-container">
+            <a href="#top" class="brand-link" aria-label="Safe Future Foundation Home">
+                <span class="brand-logo-wrap">
+                    <img id="navLogo" src="assets/logonew.png" alt="SL Waldren Logo">
+                </span>
+                <span class="brand-text">
+                    <strong>Safe Future Foundation</strong>
+                    <span id="navSubBrand">සුරක්ෂිත හෙටක් • SL Waldren</span>
+                </span>
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <a href="#who-we-are" data-ui="navWho">Who We Are</a>
+                <a href="#what-we-do" data-ui="navWhat">What We Do</a>
+                <a href="#services" data-ui="navServices">Services</a>
+                <a href="#donate-preview" data-ui="navDonate">Donate</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="lang-switcher" role="group" aria-label="Language Switcher">
+                    <span class="lang-icon" aria-hidden="true">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </span>
+                    <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                    <button type="button" class="lang-btn" data-lang="si">සිංහල</button>
+                    <button type="button" class="lang-btn" data-lang="ta">தமிழ்</button>
+                </div>
+
+                <a href="donation.html" class="nav-donate-btn" id="navDonateLink">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    <span data-ui="navDonate">Donate</span>
+                </a>
+
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <a href="#who-we-are" data-ui="navWho">Who We Are</a>
+        <a href="#what-we-do" data-ui="navWhat">What We Do</a>
+        <a href="#services" data-ui="navServices">Services</a>
+        <a href="donation.html" class="drawer-donate" data-ui="navDonate">Donate</a>
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+            <span class="lang-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </span>
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="si">සිංහල</button>
+            <button type="button" class="lang-btn" data-lang="ta">தமிழ்</button>
+        </div>
+    </div>
+
+    <!-- Floating Live Edit Toolbar -->
+    <div class="edit-toolbar" id="editToolbar">
+        <span class="et-badge" id="editLangBadge">Editing: EN</span>
+        <button type="button" class="et-btn" id="btnAddMedia">+ Media</button>
+        <button type="button" class="et-btn" id="btnAddCert">+ Cert</button>
+        <button type="button" class="et-btn" id="btnAddBeneficiary">+ Case</button>
+        <button type="button" class="et-btn" id="btnEditContact">Contact &amp; Bank</button>
+        <button type="button" class="et-btn" id="btnExportJson">Export JSON</button>
+        <button type="button" class="et-btn" id="btnImportJson">Import</button>
+        <input type="file" id="importJsonInput" accept=".json" hidden>
+        <button type="button" class="et-btn et-btn-save" id="btnSaveChanges">Save</button>
+        <button type="button" class="et-btn et-btn-danger" id="btnResetData">Reset</button>
+        <button type="button" class="et-btn" id="btnExitEdit">✕</button>
+    </div>
+
+    <main id="top">
+        <!-- Hero Section -->
+        <section class="hero-section" id="heroSection">
+            <div class="hero-bg-wrap">
+                <img id="heroBgImg" src="assets/marco-bianchetti-fRon_XlZEbM-unsplash.jpg" alt="Safe Future Foundation Hero" class="hero-bg-img">
+                <div class="edit-media-controls">
+                    <button type="button" class="emc-btn" data-action="edit-hero-bg">✎ BG Photo</button>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+
+            <div class="container hero-inner">
+                <div>
+                    <div class="hero-eyebrow">
+                        <span class="hero-dot"></span>
+                        <span id="heroLabel" data-editable="hero.label">Surakshitha Hetak — Safe Future Foundation</span>
+                    </div>
+                    <h1 class="hero-heading" id="heroHeading" data-editable="hero.heading">A Secure &amp;
+Hopeful Future</h1>
+                    <p class="hero-subheading" id="heroSubheading" data-editable="hero.subheading">සුරක්ෂිත හෙටක් — Safe Future Foundation</p>
+                    <p class="hero-desc" id="heroDesc" data-editable="hero.description">
+                        Surakshitha Hetak — Safe Future Foundation provides artificial limbs, mobility aids, rehabilitation support, and social empowerment programs for persons with disabilities in Sri Lanka.
+                    </p>
+                    <div class="hero-tags" id="heroTags"></div>
+
+                    <div class="hero-ctas">
+                        <a href="donation.html" class="btn btn-gold" id="heroDonateBtn">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            <span data-ui="heroCtaPrimary">Support a Life</span>
+                        </a>
+                        <a href="#what-we-do" class="btn btn-glass">
+                            <span data-ui="heroCtaSecondary">Explore Our Work</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+
+                    <div class="hero-contact-strip" id="heroContactStrip"></div>
+                </div>
+
+                <aside class="hero-side-card" aria-label="Foundation Highlights">
+                    <div class="hero-card-logo">
+                        <img id="heroCardLogo" src="assets/logonew.png" alt="SL Waldren Logo">
+                    </div>
+                    <div style="font-size:0.85rem;color:rgba(255,255,255,0.85);font-weight:600;">SL Waldren Prosthetic &amp; Orthotic</div>
+                    <div style="font-size:0.78rem;color:var(--gold-400);font-style:italic;">We Care For Your Need</div>
+
+                    <div class="hero-stats-grid">
+                        <div class="hero-stat">
+                            <div class="hero-stat-num" id="statMediaCount">25+</div>
+                            <div class="hero-stat-lbl" data-ui="statsMedia">Photos &amp; Videos</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-num" id="statCertCount">7</div>
+                            <div class="hero-stat-lbl" data-ui="statsCerts">Official Certifications</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-num" id="statProjectCount">6</div>
+                            <div class="hero-stat-lbl" data-ui="statsProjects">Core Focus Areas</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-num">3</div>
+                            <div class="hero-stat-lbl" data-ui="statsLangs">Languages Supported</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-bank-mini">
+                        <div>
+                            <span style="opacity:0.78;" data-ui="bankNameLabel">People's Bank — Pallepola</span>
+                            <strong id="heroBankAcc">241-2-001-3-0077957</strong>
+                        </div>
+                        <button type="button" class="copy-btn" data-copy-bank="accountNumber" data-ui="copyBtn">Copy</button>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="hero-bottom-wave" aria-hidden="true">
+                <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+                    <path fill="#f6faf7" d="M0,38 C240,78 480,0 720,38 C960,76 1200,12 1440,42 L1440,70 L0,70 Z"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- 1. WHO WE ARE -->
+        <section class="section" id="who-we-are">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">01 • Foundation</span>
+                    <h2 class="section-title" data-ui="whoWeAreTitle">Who We Are</h2>
+                    <div class="section-title-accent"></div>
+                </div>
+
+                <!-- Brand Affiliation -->
+                <div class="affiliation-card reveal" id="affiliationCard">
+                    <div class="affiliation-logo-box">
+                        <img id="partnerLogoImg" src="assets/slwarden.jpeg" alt="SL Waldren Logo">
+                        <div class="edit-media-controls">
+                            <button type="button" class="emc-btn" data-action="edit-partner-logo">✎</button>
+                        </div>
+                    </div>
+                    <div class="affiliation-body">
+                        <h3 id="affTitle" data-editable="affiliation.title">Under the Umbrella of SL Waldren</h3>
+                        <p id="affDesc" data-editable="affiliation.description"></p>
+                    </div>
+                </div>
+
+                <!-- Team Members -->
+                <div class="team-stack" id="teamContainer"></div>
+            </div>
+        </section>
+
+        <!-- Philosophy, Vision & Mission -->
+        <section class="section section-alt" id="philosophy">
+            <div class="container">
+                <div class="philosophy-grid reveal">
+                    <div class="phil-card">
+                        <h2 id="philTitle" data-editable="philosophy.title">Our Philosophical Foundation</h2>
+                        <p id="philDesc" data-editable="philosophy.description"></p>
+                    </div>
+                    <div class="vm-stack">
+                        <div class="vm-card">
+                            <div class="vm-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </div>
+                            <h3 id="visionTitle" data-editable="philosophy.visionTitle">Vision</h3>
+                            <p id="visionText" data-editable="philosophy.visionText"></p>
+                        </div>
+                        <div class="vm-card">
+                            <div class="vm-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                            </div>
+                            <h3 id="missionTitle" data-editable="philosophy.missionTitle">Mission</h3>
+                            <p id="missionText" data-editable="philosophy.missionText"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Approvals & Certifications -->
+        <section class="section" id="certifications">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Verified Credentials</span>
+                    <h2 class="section-title" data-ui="certificationsTitle">Approvals &amp; Certifications</h2>
+                    <div class="section-title-accent"></div>
+                    <p class="section-subtitle" data-ui="certificationsHint">Click any certificate to view full size</p>
+                </div>
+                <div class="certs-grid reveal" id="certsGrid"></div>
+                <button type="button" class="edit-add-btn" id="inlineAddCert">+ Add Certificate</button>
+            </div>
+        </section>
+
+        <!-- 2. WHAT WE DO -->
+        <section class="section section-alt" id="what-we-do">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">02 • Impact &amp; Gallery</span>
+                    <h2 class="section-title" data-ui="whatWeDoTitle">What We Do</h2>
+                    <div class="section-title-accent"></div>
+                </div>
+
+                <!-- Controls: Filter + View Mode + Pause/Play -->
+                <div class="media-toolbar reveal">
+                    <div class="filter-pills" role="tablist" aria-label="Media Filter">
+                        <button type="button" class="filter-pill active" data-filter="all" data-ui="filterAll">All Media</button>
+                        <button type="button" class="filter-pill" data-filter="image" data-ui="filterPhotos">Photos</button>
+                        <button type="button" class="filter-pill" data-filter="video" data-ui="filterVideos">Videos</button>
+                    </div>
+                    <div class="media-controls-right">
+                        <button type="button" class="btn btn-outline btn-sm" id="toggleMarqueePlay">
+                            <span id="marqueePlayLabel" data-ui="marqueePause">Pause</span>
+                        </button>
+                        <button type="button" class="btn btn-emerald btn-sm" id="toggleMediaView">
+                            <span id="mediaViewLabel" data-ui="marqueeViewGrid">Grid View</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Marquee Slider View -->
+                <div class="marquee-wrapper reveal" id="marqueeWrapper">
+                    <div class="marquee-track" id="marqueeTrack"></div>
+                </div>
+
+                <!-- Grid View (toggleable) -->
+                <div class="media-grid" id="mediaGrid" style="display:none;"></div>
+
+                <p class="drag-hint" id="dragHint" data-ui="dragHint">Drag or hover to pause • Click any photo or video to enlarge</p>
+                <div style="text-align:center;">
+                    <button type="button" class="edit-add-btn" id="inlineAddMedia">+ Add Photo or Video</button>
+                </div>
+
+                <!-- Sub Topic 1: Research & Recent Projects -->
+                <div class="sub-section-header reveal">
+                    <h3 class="sub-section-title" data-ui="projectsTitle">Research &amp; Recent Projects</h3>
+                    <div class="section-title-accent"></div>
+                </div>
+                <div class="projects-grid reveal" id="projectsGrid"></div>
+
+                <!-- Sub Topic 2: Our Objectives -->
+                <div class="sub-section-header reveal">
+                    <h3 class="sub-section-title" data-ui="objectivesTitle">Our Objectives</h3>
+                    <div class="section-title-accent"></div>
+                </div>
+                <div class="objectives-grid reveal" id="objectivesGrid"></div>
+            </div>
+        </section>
+
+        <!-- 3. SERVICES -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">03 • Clinical Excellence</span>
+                    <h2 class="section-title" data-ui="servicesTitle">Services</h2>
+                    <div class="section-title-accent"></div>
+                </div>
+                <div class="services-grid reveal" id="servicesGrid"></div>
+            </div>
+        </section>
+
+        <!-- 4. DONATE & BENEFICIARIES PREVIEW -->
+        <section class="section section-alt" id="donate-preview">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">04 • Humanitarian Support</span>
+                    <h2 class="section-title" data-ui="donatePreviewTitle">Beneficiaries Awaiting Support</h2>
+                    <div class="section-title-accent"></div>
+                    <p class="section-subtitle" data-ui="donatePreviewDesc"></p>
+                </div>
+
+                <div class="beneficiaries-grid reveal" id="homeBeneficiariesGrid"></div>
+                <div style="text-align:center;margin-top:0.8rem;">
+                    <button type="button" class="edit-add-btn" id="inlineAddBeneficiary">+ Add Beneficiary Case</button>
+                </div>
+
+                <div class="donate-cta-strip reveal">
+                    <div>
+                        <h3 data-ui="bankLabel">Donate via Bank Transfer</h3>
+                        <p style="opacity:0.9;font-size:0.95rem;" id="ctaBankSummary">SAFE FUTURE FOUNDATION • 241-2-001-3-0077957 • People's Bank — Pallepola (00241)</p>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+                        <button type="button" class="btn btn-glass btn-sm" data-copy-bank="accountNumber" data-ui="copyBtn">Copy</button>
+                        <a href="donation.html" class="btn btn-gold" id="ctaDonatePageLink">
+                            <span data-ui="viewAllCases">View Donation Page &amp; Bank Details</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <strong>Safe Future Foundation</strong>
+                    <p>සුරක්ෂිත හෙටක් — Empowering persons with disabilities across Sri Lanka through prosthetic care, orthotic solutions, rehabilitation, and compassion.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#who-we-are" data-ui="navWho">Who We Are</a>
+                    <a href="#what-we-do" data-ui="navWhat">What We Do</a>
+                    <a href="#services" data-ui="navServices">Services</a>
+                    <a href="donation.html" id="footerDonateLink" data-ui="navDonate">Donate</a>
+                </div>
+                <div class="footer-col">
+                    <h4 data-ui="phoneLabel">Contact</h4>
+                    <p id="footerPhone">070 215 4129</p>
+                    <p id="footerEmail">sugathlaggoda@gmail.com</p>
+                    <p id="footerAddress">175/G Galahitiyagama, Pallepola, Matale, Sri Lanka</p>
+                </div>
+                <div class="footer-logo-box">
+                    <img id="footerLogoImg" src="assets/logonew.png" alt="SL Waldren Logo">
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>
+                    <div data-ui="footerCopy">© 2026 Safe Future Foundation. All Rights Reserved.</div>
+                    <div style="font-size:0.78rem;opacity:0.72;" data-ui="footerSub">Clinical Services by SL Waldren Prosthetic &amp; Orthotic</div>
+                </div>
+                <a href="login.php" class="footer-admin-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    <span data-ui="navAdmin">Admin</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-stack">
+        <button type="button" class="fab-edit" id="fabEditToggle" title="Edit text, photos and videos">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            <span id="fabEditLabel" data-ui="editSiteBtn">Edit Site</span>
+        </button>
+        <a href="https://wa.me/94702154129" target="_blank" rel="noopener noreferrer" class="fab-whatsapp" id="fabWhatsapp" aria-label="Chat on WhatsApp">
+            <svg viewBox="0 0 32 32" width="27" height="27" fill="currentColor"><path d="M16 0C7.163 0 0 7.163 0 16c0 2.822.736 5.472 2.025 7.774L0 32l8.426-2.007A15.934 15.934 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.27 13.27 0 0 1-6.785-1.856l-.486-.29-5.003 1.193 1.215-4.87-.317-.5A13.267 13.267 0 0 1 2.667 16C2.667 8.636 8.636 2.667 16 2.667S29.333 8.636 29.333 16 23.364 29.333 16 29.333zm7.27-9.778c-.398-.199-2.354-1.162-2.72-1.294-.365-.133-.63-.199-.896.199-.265.398-1.03 1.294-1.262 1.56-.232.265-.465.298-.863.1-.398-.199-1.681-.62-3.203-1.977-1.184-1.057-1.983-2.362-2.215-2.76-.232-.398-.025-.613.174-.811.179-.178.398-.465.597-.698.199-.232.265-.398.398-.664.133-.265.066-.498-.033-.697-.1-.199-.896-2.16-1.228-2.957-.323-.776-.651-.671-.896-.683l-.764-.013c-.265 0-.697.1-1.063.498-.365.398-1.394 1.362-1.394 3.322s1.427 3.854 1.626 4.12c.199.265 2.808 4.287 6.804 6.015.951.41 1.693.655 2.271.838.954.303 1.823.26 2.51.158.766-.114 2.354-.963 2.686-1.893.332-.93.332-1.727.232-1.893-.099-.166-.365-.265-.763-.464z"/></svg>
+        </a>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Media Viewer">
+        <button type="button" class="modal-close" id="lightboxClose" aria-label="Close">✕</button>
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous">‹</button>
+        <div class="lightbox-stage">
+            <img id="lightboxImg" src="" alt="" style="display:none;">
+            <video id="lightboxVideo" controls playsinline style="display:none;"></video>
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">›</button>
+    </div>
+
+    <!-- Beneficiary Story Modal -->
+    <div class="modal-backdrop" id="storyModal" role="dialog" aria-modal="true" aria-label="Beneficiary Story">
+        <div class="dialog-box">
+            <button type="button" class="modal-close" id="storyModalClose" aria-label="Close">✕</button>
+            <img src="" alt="" class="story-modal-img" id="storyModalImg">
+            <div class="story-modal-body">
+                <div class="aid-pill" id="storyModalAid"></div>
+                <h2 id="storyModalName"></h2>
+                <div class="beneficiary-meta" id="storyModalMeta"></div>
+                <div class="story-text" id="storyModalText"></div>
+                <div class="story-bank-box" id="storyModalBank"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reusable Live Editor Modal -->
+    <div class="modal-backdrop" id="editorModal" role="dialog" aria-modal="true" aria-label="Editor">
+        <div class="dialog-box">
+            <div class="editor-dialog-header">
+                <h3 id="editorModalTitle">Edit Item</h3>
+                <button type="button" class="modal-close" id="editorModalClose" aria-label="Close">✕</button>
+            </div>
+            <div class="editor-dialog-body" id="editorModalBody"></div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/default-data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
